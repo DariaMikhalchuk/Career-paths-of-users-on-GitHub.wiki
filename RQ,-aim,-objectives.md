@@ -1,8 +1,8 @@
 ### Research questions
 
-What career paths do the users on GitHub have? 
+- What career paths do the users on GitHub have? 
 
-What type of users are there in the GitHub community according to their career trajectories?
+- What type of users are there in the GitHub community according to their career trajectories?
 
 
 ### Aim
