@@ -17,4 +17,4 @@ Our aim is to study the network structure and the structure of skills of the pro
 
 3. Determine which skills are more complex in comparison with others
 
-4. Identification of career trajectories of professionals
+4. Identify the career trajectories of professionals
