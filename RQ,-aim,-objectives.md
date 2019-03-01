@@ -1,20 +1,19 @@
 ### Research questions
 
-- What career paths do the users on GitHub have? 
+- What career paths do GitHub users who use R-language have? 
 
-- What type of users are there in the GitHub community according to their skills?
-
+- What types of users are there in the GitHub community according to their skills?
 
 ### Aim
 
-Our aim is to study the network structure and the structure of skills of the professional community on GitHub
+Our aim is to study the network structure and the structure of skills of the professional R-language community on GitHub
 
 ### Objectives
 
-1. Describe the skills structure on GitHub
+1. Description of the skills structure on GitHub (specifically, for R-language users)
 
-2. Distinguish the users according to their rise or fall in career trajectories
+2. Determination of the degree to which some skills are more complex in comparison with others
 
-3. Determine which skills are more complex in comparison with others
+3. Distinguishing the users according to their dynamics (rise, fall or stagnation) in career trajectories
 
-4. Identify the career trajectories of professionals
+4. Identification of the professionals' career trajectories
