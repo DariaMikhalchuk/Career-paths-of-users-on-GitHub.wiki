@@ -1,8 +1,8 @@
 ### Research questions
 
-- What career paths do GitHub users who use R-language have? 
+- What types of users are there in the GitHub community according to their skills? 
 
-- What types of users are there in the GitHub community according to their skills?
+- What career paths do GitHub users who use R-language have?
 
 ### Aim
 
